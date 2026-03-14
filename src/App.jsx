@@ -6,9 +6,9 @@ const PRIZES = [
   { name: "n8n", link: "https://n8n.notion.site/voucher-code" },
   { name: ".xyz", link: "https://gen.xyz/files" },
   { name: "Stockedge", link: "https://www.elearnmarkets.com/courses/display/stock-investing-made-easy" },
-  { name: "CodeCrafters Track", link: "https://codecrafters.io/" },
+  { name: "CodeCrafters ", link: "https://codecrafters.io/" },
   { name: "InsForge", link: "https://electrothon-8.devfolio.co/prizes" },
-  { name: "Interview Cake", link: "https://electrothon-8.devfolio.co/prizes" },
+  { name: "Interview Cake", link: "https://interviewcake.com/r/QWFIO7" },
   { name: "Balsamiq", USECODE: "ELECTROTHON8" },
 ];
 
